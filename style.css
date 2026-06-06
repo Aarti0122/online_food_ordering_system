@@ -1,0 +1,20 @@
+.hero{
+height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:#f8f9fa;
+}
+
+.hero h1{
+font-size:60px;
+font-weight:bold;
+}
+
+.hero p{
+font-size:20px;
+}
+.card img{
+object-fit:cover;
+}
